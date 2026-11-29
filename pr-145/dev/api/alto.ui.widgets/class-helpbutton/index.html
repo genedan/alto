@@ -22,7 +22,7 @@
     <link rel="icon" href="../../../_static/icon.png"/>
     <link rel="author" title="About these documents" href="../../../about/" />
     <link rel="search" title="Search" href="../../../search/" />
-    <link rel="next" title="SegmentedControl" href="../class-segmentedcontrol/" />
+    <link rel="next" title="HelpPanel" href="../class-helppanel/" />
     <link rel="prev" title="SidebarToggle" href="../class-sidebartoggle/" />
    
   <meta name="description" content="Alto is a free desktop music theory trainer for Linux, Windows, and Apple Silicon Macs. Its exercises use spaced repetition to schedule review of notes, intervals, chords, scales, and key signatures.">
@@ -361,6 +361,11 @@
         <svg class="i chev" width="14" height="14" aria-hidden="true"><use href="#i-chev-r"/></svg>
       </button>
     </div><ul class="kids" id="nav-api/alto.ui.control_area"><li><a class="row" href="../../alto.ui.control_area/class-controlarea/">ControlArea</a></li></ul></li><li><div class="nav-row">
+      <a class="row" href="../../alto.ui.controls_panel/">controls_panel</a>
+      <button type="button" class="nav-toggle" data-category="controls_panel" aria-controls="nav-api/alto.ui.controls_panel" aria-expanded="true" aria-label="Collapse controls_panel" hidden>
+        <svg class="i chev" width="14" height="14" aria-hidden="true"><use href="#i-chev-r"/></svg>
+      </button>
+    </div><ul class="kids" id="nav-api/alto.ui.controls_panel"><li><a class="row" href="../../alto.ui.controls_panel/class-mousestep/">MouseStep</a></li><li><a class="row" href="../../alto.ui.controls_panel/function-chord_picture/">chord_picture</a></li><li><a class="row" href="../../alto.ui.controls_panel/function-keycap/">keycap</a></li><li><a class="row" href="../../alto.ui.controls_panel/class-controlspanel/">ControlsPanel</a></li><li><a class="row" href="../../alto.ui.controls_panel/function-controls_panel_for/">controls_panel_for</a></li></ul></li><li><div class="nav-row">
       <a class="row" href="../../alto.ui.database_page/">database_page</a>
       <button type="button" class="nav-toggle" data-category="database_page" aria-controls="nav-api/alto.ui.database_page" aria-expanded="true" aria-label="Collapse database_page" hidden>
         <svg class="i chev" width="14" height="14" aria-hidden="true"><use href="#i-chev-r"/></svg>
@@ -660,7 +665,7 @@
       <button type="button" class="nav-toggle" data-category="widgets" aria-controls="nav-api/alto.ui.widgets" aria-expanded="true" aria-label="Collapse widgets" hidden>
         <svg class="i chev" width="14" height="14" aria-hidden="true"><use href="#i-chev-r"/></svg>
       </button>
-    </div><ul class="kids" id="nav-api/alto.ui.widgets"><li><a class="row" href="../function-vertical_scroll_area/">vertical_scroll_area</a></li><li><a class="row" href="../function-busy_progress_bar/">busy_progress_bar</a></li><li><a class="row" href="../class-practicecounts/">PracticeCounts</a></li><li><a class="row" href="../class-sidebartoggle/">SidebarToggle</a></li><li><a class="row" href="#" aria-current="page">HelpButton</a></li><li><a class="row" href="../class-segmentedcontrol/">SegmentedControl</a></li></ul></li><li><div class="nav-row">
+    </div><ul class="kids" id="nav-api/alto.ui.widgets"><li><a class="row" href="../function-vertical_scroll_area/">vertical_scroll_area</a></li><li><a class="row" href="../function-busy_progress_bar/">busy_progress_bar</a></li><li><a class="row" href="../class-practicecounts/">PracticeCounts</a></li><li><a class="row" href="../class-sidebartoggle/">SidebarToggle</a></li><li><a class="row" href="#" aria-current="page">HelpButton</a></li><li><a class="row" href="../class-helppanel/">HelpPanel</a></li><li><a class="row" href="../class-segmentedcontrol/">SegmentedControl</a></li></ul></li><li><div class="nav-row">
       <a class="row" href="../../alto.ui.zoom/">zoom</a>
       <button type="button" class="nav-toggle" data-category="zoom" aria-controls="nav-api/alto.ui.zoom" aria-expanded="true" aria-label="Collapse zoom" hidden>
         <svg class="i chev" width="14" height="14" aria-hidden="true"><use href="#i-chev-r"/></svg>
@@ -766,19 +771,17 @@
 <h1>HelpButton</h1>
 <dl class="py class">
 <dt class="sig sig-object py" id="alto.ui.widgets.HelpButton">
-<span id="helpbutton"></span><span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">alto.ui.widgets.</span></span><span class="sig-name descname"><span class="pre">HelpButton</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">text_provider</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">collections.abc.Callable</span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">parent</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">PySide6.QtWidgets.QWidget</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <a class="reference external" href="https://github.com/altosaurus/alto/blob/3af85e616151757c453cbadbe4847bef17b54295/alto/ui/widgets.py#L290"><span class="pre">Source</span></a></dt>
+<span id="helpbutton"></span><span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">alto.ui.widgets.</span></span><span class="sig-name descname"><span class="pre">HelpButton</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">parent</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">PySide6.QtWidgets.QWidget</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <a class="reference external" href="https://github.com/altosaurus/alto/blob/4fd7de3d1c2b661a6f365c7c07cfe69aa3e8f4cf/alto/ui/widgets.py#L300"><span class="pre">Source</span></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">PySide6.QtWidgets.QToolButton</span></code></p>
-<p>A “?” button that opens a small popover with help text.</p>
-<p>Click anywhere else to close it.</p>
+<p>A “?” button that opens and closes the help pane beside an exercise.</p>
 <p class="rubric">Examples</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">HelpButton</span><span class="p">(</span>
-<span class="gp">... </span>    <span class="k">lambda</span><span class="p">:</span> <span class="s2">"&lt;b&gt;Press the right note.&lt;/b&gt;"</span>
-<span class="gp">... </span><span class="p">)</span><span class="o">.</span><span class="n">toolTip</span><span class="p">()</span>
-<span class="go">'How this exercise works'</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">button</span> <span class="o">=</span> <span class="n">HelpButton</span><span class="p">()</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">button</span><span class="o">.</span><span class="n">toolTip</span><span class="p">(),</span> <span class="n">button</span><span class="o">.</span><span class="n">isCheckable</span><span class="p">()</span>
+<span class="go">('How this exercise works', True)</span>
 </pre></div>
 </div>
 <p><strong>Constructor</strong></p>
-<p>Create the button.</p>
+<p>Create the button, unchecked.</p>
 <table class="docutils align-default" id="id1">
 <caption><span class="caption-text">Parameters</span></caption>
 <thead>
@@ -788,38 +791,17 @@
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">text_provider</span></code></p></td>
-<td><p><code class="docutils literal notranslate"><span class="pre">callable</span></code></p></td>
-<td><p>Called with no arguments each time the help is shown, so the text can follow the current settings. It returns simple HTML.</p></td>
-</tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">parent</span></code></p></td>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">parent</span></code></p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">QWidget</span> <span class="pre">or</span> <span class="pre">None,</span> <span class="pre">default</span> <span class="pre">None</span></code></p></td>
-<td><p>The widget that owns the button. Keyword-only.</p></td>
+<td><p>The widget that owns the button.</p></td>
 </tr>
 </tbody>
 </table>
 <p class="rubric">Examples</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">calls</span> <span class="o">=</span> <span class="p">[]</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">button</span> <span class="o">=</span> <span class="n">HelpButton</span><span class="p">(</span>
-<span class="gp">... </span>    <span class="k">lambda</span><span class="p">:</span> <span class="n">calls</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span> <span class="ow">or</span> <span class="s2">"help"</span>
-<span class="gp">... </span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="c1"># the text is not asked for until the button is clicked</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">calls</span>
-<span class="go">[]</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">HelpButton</span><span class="p">()</span><span class="o">.</span><span class="n">isChecked</span><span class="p">()</span>
+<span class="go">False</span>
 </pre></div>
 </div>
-<dl class="py method">
-<dt class="sig sig-object py" id="alto.ui.widgets.HelpButton.show_help">
-<span id="helpbuttonshow_help"></span><span class="sig-name descname"><span class="pre">show_help</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span> <a class="reference external" href="https://github.com/altosaurus/alto/blob/3af85e616151757c453cbadbe4847bef17b54295/alto/ui/widgets.py#L343"><span class="pre">Source</span></a></dt>
-<dd><p>Open the popover under the button, right-aligned with it.</p>
-<p class="rubric">Examples</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">HelpButton</span><span class="p">(</span>
-<span class="gp">... </span>    <span class="k">lambda</span><span class="p">:</span> <span class="s2">"&lt;b&gt;Help&lt;/b&gt;"</span>
-<span class="gp">... </span><span class="p">)</span><span class="o">.</span><span class="n">show_help</span><span class="p">()</span>
-</pre></div>
-</div>
-</dd></dl>
-
 </dd></dl>
 
 </section>
@@ -837,11 +819,11 @@
               </span>
             </a>
             
-            <a class="next" rel="next" href="../class-segmentedcontrol/">
+            <a class="next" rel="next" href="../class-helppanel/">
               <span class="np-label">Next</span>
               <span class="np-title">
                 
-                SegmentedControl
+                HelpPanel
                 <svg class="i" width="18" height="18" aria-hidden="true"><use href="#i-next"/></svg>
               </span>
             </a>

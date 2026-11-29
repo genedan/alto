@@ -23,7 +23,7 @@
     <link rel="author" title="About these documents" href="../../../about/" />
     <link rel="search" title="Search" href="../../../search/" />
     <link rel="next" title="alto.ui.zoom" href="../../alto.ui.zoom/" />
-    <link rel="prev" title="HelpButton" href="../class-helpbutton/" />
+    <link rel="prev" title="HelpPanel" href="../class-helppanel/" />
    
   <meta name="description" content="Alto is a free desktop music theory trainer for Linux, Windows, and Apple Silicon Macs. Its exercises use spaced repetition to schedule review of notes, intervals, chords, scales, and key signatures.">
   
@@ -361,6 +361,11 @@
         <svg class="i chev" width="14" height="14" aria-hidden="true"><use href="#i-chev-r"/></svg>
       </button>
     </div><ul class="kids" id="nav-api/alto.ui.control_area"><li><a class="row" href="../../alto.ui.control_area/class-controlarea/">ControlArea</a></li></ul></li><li><div class="nav-row">
+      <a class="row" href="../../alto.ui.controls_panel/">controls_panel</a>
+      <button type="button" class="nav-toggle" data-category="controls_panel" aria-controls="nav-api/alto.ui.controls_panel" aria-expanded="true" aria-label="Collapse controls_panel" hidden>
+        <svg class="i chev" width="14" height="14" aria-hidden="true"><use href="#i-chev-r"/></svg>
+      </button>
+    </div><ul class="kids" id="nav-api/alto.ui.controls_panel"><li><a class="row" href="../../alto.ui.controls_panel/class-mousestep/">MouseStep</a></li><li><a class="row" href="../../alto.ui.controls_panel/function-chord_picture/">chord_picture</a></li><li><a class="row" href="../../alto.ui.controls_panel/function-keycap/">keycap</a></li><li><a class="row" href="../../alto.ui.controls_panel/class-controlspanel/">ControlsPanel</a></li><li><a class="row" href="../../alto.ui.controls_panel/function-controls_panel_for/">controls_panel_for</a></li></ul></li><li><div class="nav-row">
       <a class="row" href="../../alto.ui.database_page/">database_page</a>
       <button type="button" class="nav-toggle" data-category="database_page" aria-controls="nav-api/alto.ui.database_page" aria-expanded="true" aria-label="Collapse database_page" hidden>
         <svg class="i chev" width="14" height="14" aria-hidden="true"><use href="#i-chev-r"/></svg>
@@ -660,7 +665,7 @@
       <button type="button" class="nav-toggle" data-category="widgets" aria-controls="nav-api/alto.ui.widgets" aria-expanded="true" aria-label="Collapse widgets" hidden>
         <svg class="i chev" width="14" height="14" aria-hidden="true"><use href="#i-chev-r"/></svg>
       </button>
-    </div><ul class="kids" id="nav-api/alto.ui.widgets"><li><a class="row" href="../function-vertical_scroll_area/">vertical_scroll_area</a></li><li><a class="row" href="../function-busy_progress_bar/">busy_progress_bar</a></li><li><a class="row" href="../class-practicecounts/">PracticeCounts</a></li><li><a class="row" href="../class-sidebartoggle/">SidebarToggle</a></li><li><a class="row" href="../class-helpbutton/">HelpButton</a></li><li><a class="row" href="#" aria-current="page">SegmentedControl</a></li></ul></li><li><div class="nav-row">
+    </div><ul class="kids" id="nav-api/alto.ui.widgets"><li><a class="row" href="../function-vertical_scroll_area/">vertical_scroll_area</a></li><li><a class="row" href="../function-busy_progress_bar/">busy_progress_bar</a></li><li><a class="row" href="../class-practicecounts/">PracticeCounts</a></li><li><a class="row" href="../class-sidebartoggle/">SidebarToggle</a></li><li><a class="row" href="../class-helpbutton/">HelpButton</a></li><li><a class="row" href="../class-helppanel/">HelpPanel</a></li><li><a class="row" href="#" aria-current="page">SegmentedControl</a></li></ul></li><li><div class="nav-row">
       <a class="row" href="../../alto.ui.zoom/">zoom</a>
       <button type="button" class="nav-toggle" data-category="zoom" aria-controls="nav-api/alto.ui.zoom" aria-expanded="true" aria-label="Collapse zoom" hidden>
         <svg class="i chev" width="14" height="14" aria-hidden="true"><use href="#i-chev-r"/></svg>
@@ -766,7 +771,7 @@
 <h1>SegmentedControl</h1>
 <dl class="py class">
 <dt class="sig sig-object py" id="alto.ui.widgets.SegmentedControl">
-<span id="segmentedcontrol"></span><span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">alto.ui.widgets.</span></span><span class="sig-name descname"><span class="pre">SegmentedControl</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">labels</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">collections.abc.Sequence</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">icons</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">collections.abc.Sequence</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">()</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">parent</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">PySide6.QtWidgets.QWidget</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <a class="reference external" href="https://github.com/altosaurus/alto/blob/3af85e616151757c453cbadbe4847bef17b54295/alto/ui/widgets.py#L389"><span class="pre">Source</span></a></dt>
+<span id="segmentedcontrol"></span><span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">alto.ui.widgets.</span></span><span class="sig-name descname"><span class="pre">SegmentedControl</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">labels</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">collections.abc.Sequence</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">icons</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">collections.abc.Sequence</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">()</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">parent</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">PySide6.QtWidgets.QWidget</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <a class="reference external" href="https://github.com/altosaurus/alto/blob/4fd7de3d1c2b661a6f365c7c07cfe69aa3e8f4cf/alto/ui/widgets.py#L468"><span class="pre">Source</span></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">PySide6.QtWidgets.QFrame</span></code></p>
 <p>A pill-shaped row of choices of which exactly one is chosen, like
 the switch between two views.</p>
@@ -843,7 +848,7 @@ the switch between two views.</p>
 </div>
 <dl class="py method">
 <dt class="sig sig-object py" id="alto.ui.widgets.SegmentedControl.set_compact">
-<span id="segmentedcontrolset_compact"></span><span class="sig-name descname"><span class="pre">set_compact</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">compact</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span> <a class="reference external" href="https://github.com/altosaurus/alto/blob/3af85e616151757c453cbadbe4847bef17b54295/alto/ui/widgets.py#L485"><span class="pre">Source</span></a></dt>
+<span id="segmentedcontrolset_compact"></span><span class="sig-name descname"><span class="pre">set_compact</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">compact</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span> <a class="reference external" href="https://github.com/altosaurus/alto/blob/4fd7de3d1c2b661a6f365c7c07cfe69aa3e8f4cf/alto/ui/widgets.py#L564"><span class="pre">Source</span></a></dt>
 <dd><p>Show only the icons, or the icons and the text.</p>
 <p>The text is still the tooltip and the name a screen reader says.</p>
 <table class="docutils align-default" id="id3">
@@ -881,7 +886,7 @@ the switch between two views.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="alto.ui.widgets.SegmentedControl.current">
-<span id="segmentedcontrolcurrent"></span><span class="sig-name descname"><span class="pre">current</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span> <a class="reference external" href="https://github.com/altosaurus/alto/blob/3af85e616151757c453cbadbe4847bef17b54295/alto/ui/widgets.py#L515"><span class="pre">Source</span></a></dt>
+<span id="segmentedcontrolcurrent"></span><span class="sig-name descname"><span class="pre">current</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span> <a class="reference external" href="https://github.com/altosaurus/alto/blob/4fd7de3d1c2b661a6f365c7c07cfe69aa3e8f4cf/alto/ui/widgets.py#L594"><span class="pre">Source</span></a></dt>
 <dd><p>Return the number of the chosen choice.</p>
 <table class="docutils align-default" id="id4">
 <caption><span class="caption-text">Returns</span></caption>
@@ -905,7 +910,7 @@ the switch between two views.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="alto.ui.widgets.SegmentedControl.set_current">
-<span id="segmentedcontrolset_current"></span><span class="sig-name descname"><span class="pre">set_current</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">number</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span> <a class="reference external" href="https://github.com/altosaurus/alto/blob/3af85e616151757c453cbadbe4847bef17b54295/alto/ui/widgets.py#L531"><span class="pre">Source</span></a></dt>
+<span id="segmentedcontrolset_current"></span><span class="sig-name descname"><span class="pre">set_current</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">number</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span> <a class="reference external" href="https://github.com/altosaurus/alto/blob/4fd7de3d1c2b661a6f365c7c07cfe69aa3e8f4cf/alto/ui/widgets.py#L610"><span class="pre">Source</span></a></dt>
 <dd><p>Choose one, without announcing it.</p>
 <table class="docutils align-default" id="id5">
 <caption><span class="caption-text">Parameters</span></caption>
@@ -933,7 +938,7 @@ the switch between two views.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="alto.ui.widgets.SegmentedControl.restyle">
-<span id="segmentedcontrolrestyle"></span><span class="sig-name descname"><span class="pre">restyle</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span> <a class="reference external" href="https://github.com/altosaurus/alto/blob/3af85e616151757c453cbadbe4847bef17b54295/alto/ui/widgets.py#L549"><span class="pre">Source</span></a></dt>
+<span id="segmentedcontrolrestyle"></span><span class="sig-name descname"><span class="pre">restyle</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span> <a class="reference external" href="https://github.com/altosaurus/alto/blob/4fd7de3d1c2b661a6f365c7c07cfe69aa3e8f4cf/alto/ui/widgets.py#L628"><span class="pre">Source</span></a></dt>
 <dd><p>Style the control from the palette now in use: a rounded track
 with the chosen choice raised and tinted.</p>
 <p>A change of theme rebuilds the main window, so the control there
@@ -956,11 +961,11 @@ the settings, is restyled by calling this.</p>
           
           <nav class="page-nav" aria-label="Previous and next pages">
             
-            <a class="prev" rel="prev" href="../class-helpbutton/">
+            <a class="prev" rel="prev" href="../class-helppanel/">
               <span class="np-label">Previous</span>
               <span class="np-title">
                 <svg class="i" width="18" height="18" aria-hidden="true"><use href="#i-prev"/></svg>
-                HelpButton
+                HelpPanel
                 
               </span>
             </a>
