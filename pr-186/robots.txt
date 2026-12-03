@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://genedan.github.io/alto/pr-186/sitemap.xml

@@ -1,1 +1,0 @@
-Sitemap: https://genedan.github.io/alto/pr-106/dev/sitemap.xml
