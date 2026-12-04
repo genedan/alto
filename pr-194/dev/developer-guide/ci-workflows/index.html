@@ -1002,15 +1002,15 @@
 <tbody>
 <tr class="row-even"><td><p>Tests</p></td>
 <td><p>On pull requests and pushes to <code class="docutils literal notranslate"><span class="pre">main</span></code></p></td>
-<td><p>The <code class="docutils literal notranslate"><span class="pre">scope</span></code> job reports which tests apply. Code changes run pytest on the oldest and newest supported Python versions. Documentation-only changes run the docs tests on one version. Housekeeping-only changes skip pytest. Pushes to <code class="docutils literal notranslate"><span class="pre">main</span></code> use the full Python matrix. <a class="reference external" href="https://github.com/altosaurus/alto/blob/49ab87686d75527ef67e1afc87fd66ac1cce0836/.github/workflows/tests.yml">Tests workflow</a></p></td>
+<td><p>The <code class="docutils literal notranslate"><span class="pre">scope</span></code> job reports which tests apply. Code changes run pytest on the oldest and newest supported Python versions. Documentation-only changes run the docs tests on one version. Housekeeping-only changes skip pytest. Pushes to <code class="docutils literal notranslate"><span class="pre">main</span></code> use the full Python matrix. <a class="reference external" href="https://github.com/altosaurus/alto/blob/f98b169a0574c4f7becd108d28d1282647722ead/.github/workflows/tests.yml">Tests workflow</a></p></td>
 </tr>
 <tr class="row-odd"><td><p>Codecov</p></td>
 <td><p>Called by Tests for code runs</p></td>
-<td><p>The oldest Python job enforces patch coverage and attaches <code class="docutils literal notranslate"><span class="pre">coverage.xml</span></code> as <code class="docutils literal notranslate"><span class="pre">pytest-coverage</span></code>. Codecov uploads that same report. For a missed line, start with the pytest job. <a class="reference external" href="https://github.com/altosaurus/alto/blob/49ab87686d75527ef67e1afc87fd66ac1cce0836/.github/workflows/codecov.yml">Codecov workflow</a></p></td>
+<td><p>The oldest Python job enforces patch coverage and attaches <code class="docutils literal notranslate"><span class="pre">coverage.xml</span></code> as <code class="docutils literal notranslate"><span class="pre">pytest-coverage</span></code>. Codecov uploads that same report. For a missed line, start with the pytest job. <a class="reference external" href="https://github.com/altosaurus/alto/blob/f98b169a0574c4f7becd108d28d1282647722ead/.github/workflows/codecov.yml">Codecov workflow</a></p></td>
 </tr>
 <tr class="row-even"><td><p>Ruff and Pyright</p></td>
 <td><p>On pull requests touching each tool’s inputs and on every push to <code class="docutils literal notranslate"><span class="pre">main</span></code></p></td>
-<td><p>Ruff checks formatting and lint rules. Pyright checks types against the installed dependencies. Each has its own job log. <a class="reference external" href="https://github.com/altosaurus/alto/blob/49ab87686d75527ef67e1afc87fd66ac1cce0836/.github/workflows/ruff.yml">Ruff workflow</a> · <a class="reference external" href="https://github.com/altosaurus/alto/blob/49ab87686d75527ef67e1afc87fd66ac1cce0836/.github/workflows/pyright.yml">Pyright workflow</a></p></td>
+<td><p>Ruff checks formatting and lint rules. Pyright checks types against the installed dependencies. Each has its own job log. <a class="reference external" href="https://github.com/altosaurus/alto/blob/f98b169a0574c4f7becd108d28d1282647722ead/.github/workflows/ruff.yml">Ruff workflow</a> · <a class="reference external" href="https://github.com/altosaurus/alto/blob/f98b169a0574c4f7becd108d28d1282647722ead/.github/workflows/pyright.yml">Pyright workflow</a></p></td>
 </tr>
 </tbody>
 </table>
@@ -1023,7 +1023,7 @@
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference external" href="https://github.com/altosaurus/alto/blob/49ab87686d75527ef67e1afc87fd66ac1cce0836/.github/workflows/docs-check.yml">Docs check workflow</a></p></li>
+<li><p><a class="reference external" href="https://github.com/altosaurus/alto/blob/f98b169a0574c4f7becd108d28d1282647722ead/.github/workflows/docs-check.yml">Docs check workflow</a></p></li>
 </ul>
 </div>
 </li>
@@ -1031,7 +1031,7 @@
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference external" href="https://github.com/altosaurus/alto/blob/49ab87686d75527ef67e1afc87fd66ac1cce0836/.github/workflows/docs-preview.yml">Preview workflow</a></p></li>
+<li><p><a class="reference external" href="https://github.com/altosaurus/alto/blob/f98b169a0574c4f7becd108d28d1282647722ead/.github/workflows/docs-preview.yml">Preview workflow</a></p></li>
 </ul>
 </div>
 </li>
@@ -1039,7 +1039,7 @@
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference external" href="https://github.com/altosaurus/alto/blob/49ab87686d75527ef67e1afc87fd66ac1cce0836/.github/workflows/docs.yml">Docs workflow</a></p></li>
+<li><p><a class="reference external" href="https://github.com/altosaurus/alto/blob/f98b169a0574c4f7becd108d28d1282647722ead/.github/workflows/docs.yml">Docs workflow</a></p></li>
 </ul>
 </div>
 </li>
@@ -1052,8 +1052,8 @@
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference external" href="https://github.com/altosaurus/alto/blob/49ab87686d75527ef67e1afc87fd66ac1cce0836/.github/workflows/package.yml">Package workflow</a></p></li>
-<li><p><a class="reference external" href="https://github.com/altosaurus/alto/blob/49ab87686d75527ef67e1afc87fd66ac1cce0836/.github/workflows/build-packages.yml">Build packages workflow</a></p></li>
+<li><p><a class="reference external" href="https://github.com/altosaurus/alto/blob/f98b169a0574c4f7becd108d28d1282647722ead/.github/workflows/package.yml">Package workflow</a></p></li>
+<li><p><a class="reference external" href="https://github.com/altosaurus/alto/blob/f98b169a0574c4f7becd108d28d1282647722ead/.github/workflows/build-packages.yml">Build packages workflow</a></p></li>
 </ul>
 </div>
 </li>
@@ -1061,7 +1061,7 @@
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference external" href="https://github.com/altosaurus/alto/blob/49ab87686d75527ef67e1afc87fd66ac1cce0836/.github/workflows/release.yml">Release workflow</a></p></li>
+<li><p><a class="reference external" href="https://github.com/altosaurus/alto/blob/f98b169a0574c4f7becd108d28d1282647722ead/.github/workflows/release.yml">Release workflow</a></p></li>
 </ul>
 </div>
 </li>
@@ -1078,13 +1078,13 @@
 </thead>
 <tbody>
 <tr class="row-even"><td><p>Budgets</p></td>
-<td><p>Relevant pushes to <code class="docutils literal notranslate"><span class="pre">main</span></code> or a manual run time operations against fixed limits. A missed budget opens or updates a performance issue with the failing measurements. <a class="reference external" href="https://github.com/altosaurus/alto/blob/49ab87686d75527ef67e1afc87fd66ac1cce0836/.github/workflows/budgets.yml">Budgets workflow</a></p></td>
+<td><p>Relevant pushes to <code class="docutils literal notranslate"><span class="pre">main</span></code> or a manual run time operations against fixed limits. A missed budget opens or updates a performance issue with the failing measurements. <a class="reference external" href="https://github.com/altosaurus/alto/blob/f98b169a0574c4f7becd108d28d1282647722ead/.github/workflows/budgets.yml">Budgets workflow</a></p></td>
 </tr>
 <tr class="row-odd"><td><p>Performance</p></td>
-<td><p>A daily run benchmarks <code class="docutils literal notranslate"><span class="pre">main</span></code>. A manual run can measure a specific tag or commit. Results accumulate on <code class="docutils literal notranslate"><span class="pre">asv-results</span></code>, and the run attaches <code class="docutils literal notranslate"><span class="pre">speed-graphs</span></code>. A slowdown over 30% triggers an issue only after a repeat comparison on the same runner confirms it. <a class="reference external" href="https://github.com/altosaurus/alto/blob/49ab87686d75527ef67e1afc87fd66ac1cce0836/.github/workflows/performance.yml">Performance workflow</a></p></td>
+<td><p>A daily run benchmarks <code class="docutils literal notranslate"><span class="pre">main</span></code>. A manual run can measure a specific tag or commit. Results accumulate on <code class="docutils literal notranslate"><span class="pre">asv-results</span></code>, and the run attaches <code class="docutils literal notranslate"><span class="pre">speed-graphs</span></code>. A slowdown over 30% triggers an issue only after a repeat comparison on the same runner confirms it. <a class="reference external" href="https://github.com/altosaurus/alto/blob/f98b169a0574c4f7becd108d28d1282647722ead/.github/workflows/performance.yml">Performance workflow</a></p></td>
 </tr>
 <tr class="row-even"><td><p>Register plugin</p></td>
-<td><p>Applying <code class="docutils literal notranslate"><span class="pre">plugin-approved</span></code> to an open issue validates the registration form and prepares a registry change on a branch for review. <a class="reference external" href="https://github.com/altosaurus/alto/blob/49ab87686d75527ef67e1afc87fd66ac1cce0836/.github/workflows/register-plugin.yml">Register plugin workflow</a></p></td>
+<td><p>Applying <code class="docutils literal notranslate"><span class="pre">plugin-approved</span></code> to an open issue validates the registration form and prepares a registry change on a branch for review. <a class="reference external" href="https://github.com/altosaurus/alto/blob/f98b169a0574c4f7becd108d28d1282647722ead/.github/workflows/register-plugin.yml">Register plugin workflow</a></p></td>
 </tr>
 </tbody>
 </table>
