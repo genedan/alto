@@ -48,7 +48,7 @@ const views = [
     ],
   },
   {
-    name: "Systems diagram", anchor: "macos-systems-diagram",
+    name: "Packaging flow", anchor: "macos-systems-diagram",
     pairedInputs: true,
     summary: "The tested app and an Applications link meet in one staging directory. The disk-image tool packages that directory, and Apple’s notary service checks the signed download.",
     steps: [

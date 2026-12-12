@@ -77,7 +77,7 @@ const views = [
     ],
     anchor: "build-inputs"
   },
-  { name: "Systems diagram", anchor: "systems-diagram", panel: document.getElementById("archive-system") },
+  { name: "Packaging flow", anchor: "systems-diagram", panel: document.getElementById("archive-system") },
   { name: "Archive contents", anchor: "archive-contents", panel: document.getElementById("linux-archive-contents") },
   {
     name: "Assembly steps",

@@ -50,7 +50,7 @@ const views = [
     ],
   },
   {
-    name: "Systems diagram", anchor: "windows-systems-diagram",
+    name: "Packaging flow", anchor: "windows-systems-diagram",
     pairedInputs: true,
     summary: "The frozen app and the installer recipe feed the compiler. Follow the setup executable from the build machine through signing to the learner’s download.",
     steps: [
